@@ -102,6 +102,12 @@ PAGES = (
         "FAQ | FuckWhatDay",
         "Frequently avoided questions about FuckWhatDay.",
     ),
+    Page(
+        "whats-new.html",
+        "What's New",
+        "What's new | FuckWhatDay",
+        "The release history of FuckWhatDay, all one entry of it.",
+    ),
 )
 
 
